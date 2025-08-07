@@ -1,0 +1,20 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student ID Cards</title>
+</head>
+<body>
+    <h2>Student ID Cards</h2>
+    {% for student in students %}
+        <div style="border:1px solid #ccc; padding:10px; margin:10px;">
+            <img src="{% static 'student/images/download (1).jpg' %}" width="100"><br>
+            <strong>Name:</strong> {{ student.name }}<br>
+            <strong>Class:</strong> {{ student.student_class }}<br>
+            <strong>Section:</strong> {{ student.section }}<br>
+            <strong>ID:</strong> {{ student.student_id }}
+        </div>
+    {% endfor %}
+</body>
+</html>
